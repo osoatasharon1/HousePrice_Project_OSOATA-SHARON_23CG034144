@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>House Price Prediction</h2>
+    <form action="/predict" method="post">
+        Overall Quality: <input type="number" name="OverallQual"><br>
+        Living Area (sqft): <input type="number" name="GrLivArea"><br>
+        Garage Cars: <input type="number" name="GarageCars"><br>
+        Full Bath: <input type="number" name="FullBath"><br>
+        Year Built: <input type="number" name="YearBuilt"><br>
+        Neighborhood: <input type="number" name="Neighborhood"><br>
+        <input type="submit" value="Predict">
+    </form>
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
